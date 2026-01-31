@@ -1,0 +1,547 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ================= MAIN / HERO ================= */
+.main {
+    width: 100%;
+    height: 100vh;
+    background: url(bg.jpg) center/cover no-repeat;
+    position: relative;
+}
+
+/* ================= NAVBAR ================= */
+
+.logo {
+    width: 160px;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.navbar nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar nav ul li a:hover {
+    color: #056909;
+}
+
+
+/* ================= HERO INFO ================= */
+.info {
+    margin-left: 7%;
+    margin-top: 6%;
+}
+
+.info h1 {
+    font-size: 60px;
+    color: #24201e;
+}
+
+.info h3 {
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.info span {
+    color: #e6683b;
+}
+
+.info a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #24201e;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.info a:hover {
+    background: #3baed1;
+}
+
+/* ================= HERO IMAGE ================= */
+.image {
+    position: absolute;
+    right: 200px;
+    bottom: 0;
+    width: 250px;
+}
+
+.image img {
+    width: 100%;
+}
+
+/* ================= SOCIAL ICONS ================= */
+.icons {
+    margin-left: 7%;
+    margin-top: 20px;
+}
+
+.icons ion-icon {
+    font-size: 35px;
+    margin-right: 15px;
+    color: #000;
+    transition: 0.3s;
+}
+
+.icons ion-icon:hover {
+    color: #3baed1;
+}
+
+/* ================= SECTION GENERAL ================= */
+section {
+    padding: 60px 8%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.heading-p {
+    text-align: center;
+    font-size: 18px;
+    color: gray;
+}
+
+/* ================= ABOUT ================= */
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-left img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.basic {
+    display: flex;
+    gap: 20px;
+}
+
+.box {
+    padding: 20px;
+    border: 2px solid #000;
+    border-radius: 20px;
+    text-align: center;
+    width: 100%;
+}
+
+.icon1 {
+    width: 60px;
+    margin-bottom: 10px;
+}
+
+/* ================= SKILLS ================= */
+.sub-title {
+    text-align: center;
+    font-size: 45px;
+    margin: 60px 0 20px;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+}
+
+.horizontal-bars .bar {
+    margin-bottom: 25px;
+}
+
+.horizontal-bars span {
+    font-weight: bold;
+}
+
+.progress-line {
+    width: 100%;
+    height: 6px;
+    background: #ddd;
+    border-radius: 10px;
+    margin-top: 5px;
+}
+
+.progress-line span {
+    display: block;
+    height: 100%;
+    background: #0e6dac;
+    border-radius: 10px;
+}
+
+.progress-line.html span { width: 90%; }
+.progress-line.css span { width: 70%; }
+.progress-line.Python span { width: 80%; }
+.progress-line.mysql span { width: 75%; }
+
+/* ================= PROFESSIONAL SKILLS ================= */
+.container1 {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.progress {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: conic-gradient(var(--clr) calc(var(--i)*1%), #ddd 0);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.progress h3 {
+    font-size: 28px;
+}
+
+.progress h4 {
+    font-size: 14px;
+}
+
+/* ================= PROJECTS ================= */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+#projects .heading-p {
+    width: 100%;
+    text-align: center;
+    font-size: 50px;          /* BIG TEXT */
+    font-weight: 700;
+    color: rgb(36,32,30);
+    margin-bottom: 60px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+.project,
+.project1 {
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.project img,
+.project1 img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 1px solid #000;
+    border-radius: 20px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+/* Contact Section */
+#contact {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+#contact h1 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1000px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 250px;
+}
+
+.contact-info div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.contact-info img.icon1 {
+    width: 30px;
+    height: 30px;
+    margin-right: 15px;
+}
+
+.contact-info h3 {
+    font-size: 18px;
+    color: #555;
+}
+
+.contact-form {
+    flex: 1;
+    min-width: 300px;
+    text-align: left;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    width: 100%;
+    resize: none;
+}
+
+.contact-form button {
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: #056909;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #045606;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+
+/* ================= FOOTER ================= */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #f2f2f2;
+    margin-top: 40px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+    /* Reduce hero section spacing */
+    .info {
+        margin-left: 5%;
+        margin-top: 8%;
+    }
+    
+    .info h1 {
+        font-size: 50px;
+    }
+    
+    .info h3 {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    
+    .image {
+        right: 100px;
+        width: 200px;
+    }
+    
+    .navbar nav ul {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Stack navbar items vertically for mobile */
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px;
+    }
+
+    .navbar nav ul {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .navbar nav ul li a {
+        font-size: 16px;
+    }
+
+    /* Adjust hero info */
+    .info {
+        margin: 15% 5% 5% 5%;
+    }
+
+    .info h1 {
+        font-size: 40px;
+    }
+
+    .info h3 {
+        font-size: 15px;
+        line-height: 22px;
+    }
+
+    /* Hide hero image for small devices */
+    .image {
+        display: none;
+    }
+
+    /* About section grid to single column */
+    .about-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .about-right p {
+        text-align: center;
+    }
+
+    .basic {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .horizontal-bars .bar {
+        margin-bottom: 20px;
+    }
+
+    .container1 {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* Projects section grid to single column */
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Resume section center */
+    .header-container {
+        gap: 15px;
+    }
+
+    .header-container h2 {
+        font-size: 32px;
+    }
+
+    .header-container a {
+        padding: 10px 20px;
+        font-size: 16px;
+    }
+
+    /* Contact section stacked */
+    .contact-container {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+    }
+
+    .contact-info,
+    .contact-form {
+        text-align: center;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Hero section */
+    .info h1 {
+        font-size: 32px;
+    }
+
+    .info h3 {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .info a {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+
+    /* Navbar links smaller */
+    .navbar nav ul li a {
+        font-size: 14px;
+    }
+
+    /* About section padding */
+    section {
+        padding: 40px 5%;
+    }
+
+    /* Skills text smaller */
+    .sub-title {
+        font-size: 36px;
+    }
+
+    .heading {
+        font-size: 32px;
+    }
+
+    .progress h3 {
+        font-size: 22px;
+    }
+
+    .progress h4 {
+        font-size: 12px;
+    }
+
+    /* Footer smaller */
+    footer {
+        padding: 15px;
+        font-size: 14px;
+    }
+}
+
